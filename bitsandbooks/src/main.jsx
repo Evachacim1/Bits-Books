@@ -4,7 +4,7 @@ import './styles.css';
 
 const initialItems = []; // Start with an empty marketplace; users add their own listings.
 
-const categories = ['All Categories', 'Electronics', 'Gaming', 'Fashion', 'Collectibles', 'Home & Living', 'Sports'];
+const categories = ['All Categories', 'Books', 'Bits', 'Collectibles', 'Electronics', 'Gaming','Other'];
 const money = n => '$' + Number(n).toFixed(2).replace(/\.00$/, '');
 function App() {
     const [items, setItems] = useState(() => { try { return JSON.parse(localStorage.getItem('th-listings') || '[]') } catch { return [] } });
